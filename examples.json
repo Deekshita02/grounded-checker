@@ -1,0 +1,20 @@
+[
+  {
+    "name": "supported",
+    "reference": "The package was returned on Monday.",
+    "answer": "The package returned on Monday.",
+    "expected": "supported"
+  },
+  {
+    "name": "unsupported",
+    "reference": "The package was returned on Monday.",
+    "answer": "The package was stored in a warehouse.",
+    "expected": "unsupported"
+  },
+  {
+    "name": "in_between",
+    "reference": "The package was returned on Monday.",
+    "answer": "The package was returned on Tuesday.",
+    "expected": "partial"
+  }
+]
